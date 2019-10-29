@@ -43,12 +43,12 @@
 1. Скопируйте этот репозиторий к себе на локальный ПК
 2. Если до этого вы не имели дело с mbed OS, начните с папки Getting started
 3. Открываем её в VScode. В ней нас интересует папка `.vscode`
-#### c_cpp_properties
+#### c_cpp_properties.json
 * В `includePath` укажите путь до папки с файлами OS из предыдущего раздела
 * В `compilerPath` укажите путь до ARM компилятора
-#### task
+#### tasks.json
 * В задании openOCD в секции `cwd` прописать путь, куда вы распаковали архив с openOCD
-#### launch
+#### launch.json
 * В `MIDebuggerPath` указать путь до отладчика GDB в составе ARM ToolChain
 4. Далее в основной папке с проектом открываем для редактирования пакетный файл `mbed-os_build`. Нас интересует следующее:  
     `SET mbed-os_dir=%userprofile%\src\arm\mbed\mbed-os`- пропишите сюда путь до папки с файлами OS  
