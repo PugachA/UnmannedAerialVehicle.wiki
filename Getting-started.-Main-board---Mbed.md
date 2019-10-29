@@ -3,7 +3,7 @@
 * [VScode](https://code.visualstudio.com/) - IDE
 * [ARM ToolChain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm) - компилятор и прочее
 * [Mbed CLI](https://github.com/ARMmbed/mbed-cli-windows-installer/releases) - средство управления проектом ОС
-* [OpenOCD](https://sourceforge.net/projects/openocd/files/openocd/0.10.0/) - для отладки
+* [OpenOCD](http://www.freddiechopin.info/en/download/category/4-openocd) - для отладки
 
 ## Set up
 ### Установка
