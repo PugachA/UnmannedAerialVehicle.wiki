@@ -54,8 +54,8 @@
     `SET mbed-os_dir=%userprofile%\src\arm\mbed\mbed-os`- пропишите сюда путь до папки с файлами OS  
     `SET project_name=Getting_started` - укажите название проекта (имя основной папки)  
     `SET project_dir=%userprofile%\Documents\Projects\OS\%project_name%` - укажите путь до папки с проектом  
-    `SET board=DISCO_L476VG` - укажите целевую плату  
-    `SET toolchain=GCC_ARM` - укажите целевой framework  
+    `SET board=DISCO_L476VG` - укажите целевую плату, согласно документации mbed CLI  
+    `SET toolchain=GCC_ARM` - укажите целевой framework , согласно документации mbed CLI  
 Ваших изменений в данном случае требуют лишь первые 3 переменные
 5. Ещё кое-что. При изменении стандартной скорости UART будет пересобран весь проект поэтому убедитесь, что в файле
 `mbed_app.json` установлена нужная вам скорость  
