@@ -11,6 +11,7 @@
 * Приемник/передатчик HC-12 433 МГц (1 000м) [ссылка](https://aliexpress.ru/item/4001128929066.html?spm=a2g0o.productlist.0.0.1ea532e8lPXFWa&algo_pvid=1f27033d-9a1c-4563-a3e4-cdf23c75041b&algo_expid=1f27033d-9a1c-4563-a3e4-cdf23c75041b-13&btsid=0b8b15cb16020119474814161ec31c&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
 
 Ссылки по подключению:
-http://v-mishakov.ru/Arduino/radiomodul_cdsenet.html
-https://radiolaba.ru/microcotrollers/podklyuchenie-radiomoduley-hc-12-na-osnove-transivera-si4463.html
+* http://v-mishakov.ru/Arduino/radiomodul_cdsenet.html
+* https://radiolaba.ru/microcotrollers/podklyuchenie-radiomoduley-hc-12-na-osnove-transivera-si4463.html
+* https://mysku.ru/blog/china-stores/41423.html
 
