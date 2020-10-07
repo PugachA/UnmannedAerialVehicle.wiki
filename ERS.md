@@ -16,5 +16,5 @@
 * https://mysku.ru/blog/china-stores/41423.html
 
 ### Инструменты визуализации данных
-WPF RealTimeGraphX https://github.com/royben/RealTimeGraphX/issues
-WPF SCICHART [ссылка](https://www.scichart.com/documentation/win/current/webframe.html#Tutorial%2006%20-%20Adding%20Realtime%20Updates.html)
+* WPF RealTimeGraphX https://github.com/royben/RealTimeGraphX/issues
+* WPF SCICHART [ссылка](https://www.scichart.com/documentation/win/current/webframe.html#Tutorial%2006%20-%20Adding%20Realtime%20Updates.html)
