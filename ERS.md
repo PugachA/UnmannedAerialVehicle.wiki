@@ -3,6 +3,7 @@
 Ссылка на даташит https://github.com/mcauser/MCUDEV_DEVEBOX_F407VGT6
 
 ## Передача телеметрии с борта на наземную аппаратуру
+### Аппаратура
 Подходящая аппаратура для реализации передачи телеметрии с борта на наземную аппаратуру:
 * Приемник/передатчик AX5243 433 МГц (8 000м) [ссылка](https://aliexpress.ru/item/32796185657.html?spm=a2g0o.cart.0.0.2b683c00RKyaUM&mp=1&_ga=2.133244999.870827113.1602009853-1869451138.1577122689&_gac=1.220799466.1600521096.CjwKCAjw2Jb7BRBHEiwAXTR4jb8R0438IbnQGU7MnpwZQK-7S7Cvo84dSEaeHgDPCqFV-z5w2QVGZBoC4ScQAvD_BwE)
 * Антенна [ссылка](https://aliexpress.ru/item/32793439745.html?spm=a2g0o.cart.0.0.d7603c00sEUI9A&mp=1&_ga=2.133244999.870827113.1602009853-1869451138.1577122689&_gac=1.220799466.1600521096.CjwKCAjw2Jb7BRBHEiwAXTR4jb8R0438IbnQGU7MnpwZQK-7S7Cvo84dSEaeHgDPCqFV-z5w2QVGZBoC4ScQAvD_BwE)
