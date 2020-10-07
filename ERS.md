@@ -22,3 +22,5 @@
 ### Инструмент для работы с картами 
 * GMap.NET [ссылка](https://stackoverflow.com/questions/42973526/how-to-integrate-gmap-net-in-wpf-how-to-work-with-gmap-net-winforms-controls-in)
 * Видео https://www.youtube.com/watch?v=O9QZqYaFAxs&ab_channel=%D0%A1%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C
+### Камера
+https://www.youtube.com/watch?v=4ZBePhvjMW0&ab_channel=GalKremer
