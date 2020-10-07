@@ -19,3 +19,6 @@
 ### Инструменты визуализации данных
 * WPF RealTimeGraphX https://github.com/royben/RealTimeGraphX/issues
 * WPF SCICHART [ссылка](https://www.scichart.com/documentation/win/current/webframe.html#Tutorial%2006%20-%20Adding%20Realtime%20Updates.html)
+### Инструмент для работы с картами 
+* GMap.NET [ссылка](https://stackoverflow.com/questions/42973526/how-to-integrate-gmap-net-in-wpf-how-to-work-with-gmap-net-winforms-controls-in)
+* Видео https://www.youtube.com/watch?v=O9QZqYaFAxs&ab_channel=%D0%A1%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C
