@@ -18,7 +18,7 @@
   * [Системы]()
     * [САС]()
       * [Архитектура]()
-      * [Подключение](https://github.com/PugachA/UnmannedAerialVehicle/wiki/ERS#%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
+      * [Подключение](https://github.com/PugachA/UnmannedAerialVehicle/wiki/%5BERS%5D-%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
       * [Устройство выброса парашюта]()
       * [Система отключения двигателя]()
       * [Ссылки и даташиты]()
