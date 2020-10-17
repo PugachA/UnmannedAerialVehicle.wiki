@@ -9,5 +9,3 @@
 |GPIO Порт для переключения мультиплексора|PE9|
 |ШИМ для управления двигателем|PA2|
 |GPIO для пищалки|PE7|
-
-![](https://user-images.githubusercontent.com/33801216/84044506-585c3e80-a9b0-11ea-81de-26fb8f8efc5f.jpg)
